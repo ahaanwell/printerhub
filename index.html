@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrinterHub - Professional Printer Support & Solutions</title>
+    <meta name="description"
+        content="Expert printer support services including installation, troubleshooting, maintenance, and 24/7 technical assistance for all printer brands.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+      <link rel="icon" type="image/x-icon" href="/assits/hplogo.png">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#2563eb',
+                        'secondary': '#1e40af',
+                        'accent': '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-inter bg-gradient-to-br from-gray-50 to-blue-50">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-b border-white/20 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- HP Logo -->
+                <div class="flex items-center">
+                    <img src="/assits/hplogo.png" alt="HP Logo" class="h-16 w-auto">
+                </div>
+
+                <!-- Chat Button -->
+                <div class="flex items-center">
+                    <button
+                        class="px-4 py-1.5 text-white rounded font-semibold transition-all duration-300 shadow-lg hover:shadow-xl"
+                        style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                        onmouseout="this.style.backgroundColor='#007dbd'">
+                        <i class="fas fa-comments mr-2"></i>Chat Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[60vh] sm:h-[50vh] bg-cover bg-center bg-no-repeat"
+        style="background-image: url('/assits/banner.avif'); margin-top: 64px;">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/30"></div>
+        <!-- HP Color Overlay -->
+        <div class="absolute inset-0" style="background-color: rgba(0, 125, 189, 0.2);"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 h-full flex items-center justify-center">
+            <div class="text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+                <h1 class="text-3xl md:text-4xl font-bold mb-6 drop-shadow-lg">
+                    Download & Setup <span class="text-[#007dbd]">Printer</span>
+                </h1>
+                <p class="text-lg md:text-xl mb-8 text-white drop-shadow-md">
+                    Expert technical assistance for Printers with instant solutions
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button
+                        class="px-4 py-1.5 text-white rounded font-semibold transition-colors shadow-lg setup-service-btn"
+                        style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                        onmouseout="this.style.backgroundColor='#007dbd'">
+                        Download Driver
+                    </button>
+                    <button id="setupButton"
+                        class="px-4 py-1.5 bg-transparent border-2 border-white text-white rounded font-semibold hover:bg-white hover:text-[#007dbd] transition-colors shadow-lg">
+                        Setup Printer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand-Specific Support Section -->
+    <section id="brands" class="py-8 sm:py-12 lg:py-16 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Brand-Specific <span class="text-[#007dbd]">
+                        Install & Setup
+                    </span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Expert support for all major printer brands with specialized knowledge and tools
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+                <!-- HP Printers Card -->
+                <div
+                    class="brand-card bg-white p-4 sm:p-6 rounded-xl border-2 border-[#007dbd]/20 hover:border-[#007dbd] hover:shadow-xl transition-all cursor-pointer group">
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 mx-auto flex items-center justify-center mb-3 sm:mb-4">
+                            <img src="/assits/hplogo.png" alt="HP Logo"
+                                class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform" />
+                        </div>
+
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">HP Printers</h3>
+                        <p class="text-gray-600 text-sm mb-4">Expert support for HP
+                            printers including troubleshooting,
+                            setup, and driver updates.</p>
+                        <button class="setup-brand-btn text-white px-4 py-2 rounded text-sm transition-colors"
+                            style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                            onmouseout="this.style.backgroundColor='#007dbd'">
+                            Setup Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Canon Printers Card -->
+                <div
+                    class="brand-card bg-white p-4 sm:p-6 rounded-xl border-2 border-[#007dbd]/20 hover:border-[#007dbd] hover:shadow-xl transition-all cursor-pointer group">
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 mx-auto flex items-center justify-center mb-3 sm:mb-4">
+                            <img src="/assits/canonlogo.png" alt="Canon logo"
+                                class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Canon Printers</h3>
+                        <p class="text-gray-600 text-sm mb-4">Solutions for Canon
+                            printer issues including setup,
+                            connectivity, and print quality.</p>
+                        <button class="setup-brand-btn text-white px-4 py-2 rounded text-sm transition-colors"
+                            style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                            onmouseout="this.style.backgroundColor='#007dbd'">
+                            Setup Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Brother Printers Card -->
+                <div
+                    class="brand-card bg-white p-4 sm:p-6 rounded-xl border-2 border-[#007dbd]/20 hover:border-[#007dbd] hover:shadow-xl transition-all cursor-pointer group">
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 mx-auto flex items-center justify-center mb-3 sm:mb-4">
+                            <img src="/assits/brotherlogo.jpg" alt="Brother Logo"
+                                class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Brother Printers</h3>
+                        <p class="text-gray-600 text-sm mb-4">Support for Brother
+                            printers including troubleshooting,
+                            software updates, and maintenance.</p>
+                        <button class="setup-brand-btn text-white px-4 py-2 rounded text-sm transition-colors"
+                            style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                            onmouseout="this.style.backgroundColor='#007dbd'">
+                            Setup Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Epson Printers Card -->
+                <div
+                    class="brand-card bg-white p-4 sm:p-6 rounded-xl border-2 border-[#007dbd]/20 hover:border-[#007dbd] hover:shadow-xl transition-all cursor-pointer group">
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 mx-auto flex items-center justify-center mb-3 sm:mb-4">
+                            <img src="/assits/epsonlogo.png" alt="Epson Logo"
+                                class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform">
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Epson Printers</h3>
+                        <p class="text-gray-600 text-sm mb-4">Assistance with Epson
+                            printer setup, driver installation,
+                            and printing issues.</p>
+                        <button class="setup-brand-btn text-white px-4 py-2 rounded text-sm transition-colors"
+                            style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                            onmouseout="this.style.backgroundColor='#007dbd'">
+                            Setup Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Printer Identification Section -->
+    <section class="py-8 sm:py-12 lg:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Identify Your <span class="text-[#007dbd]">Printer</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Find manuals, drivers, and specific product information for your printer
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
+                <!-- Left Side - Printer Image -->
+                <div class="text-center lg:text-left order-2 lg:order-1">
+                    <div class="relative py-4 sm:py-6">
+                        <img src="/assits/NSLaser.avif" alt="Printer Identification"
+                            class="w-full max-w-xs sm:max-w-sm lg:max-w-md mx-auto rounded-xl shadow-lg">
+                        <img src="/assits/Laserjet.avif" alt="Printer Identification"
+                            class="w-full max-w-xs sm:max-w-sm lg:max-w-md mx-auto rounded-xl shadow-lg mt-2 sm:mt-3">
+                        <div class="absolute inset-0 bg-[#007dbd]/10 rounded-xl"></div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Identification Methods -->
+                <div class="space-y-6 sm:space-y-8 order-1 lg:order-2">
+                    <div
+                        class="bg-gradient-to-r from-[#007dbd]/5 to-[#007dbd]/10 p-4 sm:p-6 rounded-xl border border-[#007dbd]/20">
+                        <h3 class="text-lg sm:text-xl font-semibold text-gray-900 mb-3 sm:mb-4 flex items-center">
+                            <i class="fas fa-search text-[#007dbd] mr-2 sm:mr-3 text-sm sm:text-base"></i>
+                            How to Identify Your Printer
+                        </h3>
+                        <ul class="space-y-2 sm:space-y-3 text-gray-700 text-sm sm:text-base">
+                            <li class="flex items-start">
+                                <i
+                                    class="fas fa-check-circle text-[#007dbd] mr-2 sm:mr-3 mt-1 text-xs sm:text-sm flex-shrink-0"></i>
+                                <span>Check the product label on the front or back of your printer</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i
+                                    class="fas fa-check-circle text-[#007dbd] mr-2 sm:mr-3 mt-1 text-xs sm:text-sm flex-shrink-0"></i>
+                                <span>Look for the model number (e.g., LaserJet Pro, PIXMA, WorkForce)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i
+                                    class="fas fa-check-circle text-[#007dbd] mr-2 sm:mr-3 mt-1 text-xs sm:text-sm flex-shrink-0"></i>
+                                <span>Check the printer's control panel or settings menu</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i
+                                    class="fas fa-check-circle text-[#007dbd] mr-2 sm:mr-3 mt-1 text-xs sm:text-sm flex-shrink-0"></i>
+                                <span>Use manufacturer's app to automatically detect your printer</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Search Box -->
+                    <div class="bg-white p-4 sm:p-6 rounded-xl border-2 border-[#007dbd]/20 shadow-lg">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Search for Your
+                            Printer</h4>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <input type="text"
+                                placeholder="Enter printer model (e.g., LaserJet Pro M404n, PIXMA TR4520)"
+                                class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#007dbd] focus:border-[#007dbd] outline-none">
+                            <button id="searchPrinterBtn"
+                                class="w-full sm:w-auto px-6 py-3 text-white rounded-lg font-semibold transition-colors"
+                                style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                                onmouseout="this.style.backgroundColor='#007dbd'">
+                                <i class="fas fa-search mr-2"></i>Search
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Support Options -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div
+                            class="flex items-center p-4 bg-gray-50 hover:bg-[#007dbd]/5 rounded-lg transition-colors group cursor-pointer setup-service-btn">
+                            <i class="fas fa-book text-[#007dbd] mr-3 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h5 class="font-semibold text-gray-900">User Manuals</h5>
+                                <p class="text-sm text-gray-600">Download PDF manuals</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex items-center p-4 bg-gray-50 hover:bg-[#007dbd]/5 rounded-lg transition-colors group cursor-pointer setup-service-btn">
+                            <i
+                                class="fas fa-download text-[#007dbd] mr-3 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h5 class="font-semibold text-gray-900">Drivers & Software</h5>
+                                <p class="text-sm text-gray-600">Latest drivers</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex items-center p-4 bg-gray-50 hover:bg-[#007dbd]/5 rounded-lg transition-colors group cursor-pointer setup-service-btn">
+                            <i class="fas fa-tools text-[#007dbd] mr-3 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h5 class="font-semibold text-gray-900">Troubleshooting</h5>
+                                <p class="text-sm text-gray-600">Fix common issues</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex items-center p-4 bg-gray-50 hover:bg-[#007dbd]/5 rounded-lg transition-colors group cursor-pointer setup-service-btn">
+                            <i class="fas fa-cog text-[#007dbd] mr-3 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h5 class="font-semibold text-gray-900">Setup & Install</h5>
+                                <p class="text-sm text-gray-600">Installation guides</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-8 sm:pt-8 lg:pt-10 pb-4 sm:pb-4 lg:pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div class="sm:col-span-2 lg:col-span-1">
+                    <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">
+                        <i class="fas fa-print mr-2"></i>PrinterHub
+                    </h3>
+                    <p class="text-gray-400 mb-4 text-sm sm:text-base leading-relaxed">Professional printer support
+                        services with 24/7 expert assistance for
+                        all your printing needs.</p>
+                    <div class="flex space-x-3 sm:space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg sm:text-xl">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg sm:text-xl">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg sm:text-xl">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-lg sm:text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Services</h4>
+                    <ul class="space-y-1 sm:space-y-2 text-gray-400 text-sm sm:text-base">
+                        <li><a href="#" class="hover:text-white transition-colors">Printer Installation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Maintenance & Repair</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Network Setup</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Driver Support</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">24/7 Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Support</h4>
+                    <ul class="space-y-1 sm:space-y-2 text-gray-400 text-sm sm:text-base">
+                        <li><a href="#" class="hover:text-white transition-colors">HP Printers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Canon Printers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Brother Printers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Epson Printers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Troubleshooting</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Links Section -->
+            <div class="border-t border-gray-800 mt-3 sm:mt-4 pt-3 sm:pt-4">
+                <div
+                    class="flex flex-wrap justify-start gap-1 sm:gap-2 lg:gap-3 text-xs sm:text-sm text-gray-100 mb-3 sm:mb-4">
+                    <a href="#" class="hover:text-white transition-colors">Recalls</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Product recycling</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Accessibility</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">CSR Policy</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Entity Annual Return</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Terms of use</a>
+                    <span class="text-gray-600 hidden sm:inline">|</span>
+                    <a href="#" class="hover:text-white transition-colors">Cookie Preferences</a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-start text-gray-300 text-xs sm:text-sm">
+                    <p>&copy;2025 The information contained herein is subject to change
+                        without notice.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Search Modal -->
+    <div id="searchModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg w-full max-w-2xl">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-xl font-semibold">Search Support</h3>
+                        <button id="closeSearch" class="text-gray-500 hover:text-gray-700">
+                            <i class="fas fa-times text-xl"></i>
+                        </button>
+                    </div>
+                    <div class="relative">
+                        <input type="text" id="searchInput"
+                            placeholder="Search for printer issues, solutions, or topics..."
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        <i class="fas fa-search absolute right-3 top-3 text-gray-400"></i>
+                    </div>
+                    <div id="searchResults" class="mt-4 max-h-64 overflow-y-auto">
+                        <!-- Search results will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Setup/Installation Modal -->
+    <div id="setupModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-2 sm:p-4">
+            <div
+                class="bg-white rounded-lg w-full max-w-sm sm:max-w-md lg:max-w-lg max-h-[90vh] sm:max-h-[80vh] overflow-y-auto">
+                <!-- Setup Form -->
+                <div id="setupForm" class="py-4 sm:py-6 lg:py-8 px-4 sm:px-6 lg:px-10">
+                    <div class="flex justify-between items-center mb-4 sm:mb-6">
+                        <div class="flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg flex items-center justify-center"
+                                style="background-color: #007dbd;">
+                                <i class="fas fa-cog text-white text-sm sm:text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-bold text-gray-900">Printer Setup</h3>
+                                <p class="text-gray-600 text-xs sm:text-sm">Professional printer installation service
+                                </p>
+                            </div>
+                        </div>
+                        <button id="closeSetupModal"
+                            class="w-6 h-6 sm:w-8 sm:h-8 bg-gray-100 hover:bg-gray-200 rounded-lg flex items-center justify-center transition-all duration-300">
+                            <i class="fas fa-times text-gray-600 text-xs sm:text-sm"></i>
+                        </button>
+                    </div>
+
+                    <!-- <div class="mb-6 p-4 rounded-lg border"
+                        style="background: linear-gradient(135deg, rgba(0, 125, 189, 0.05) 0%, rgba(0, 125, 189, 0.1) 100%); border-color: rgba(0, 125, 189, 0.2);">
+                        <div class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-info-circle text-sm" style="color: #007dbd;"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-semibold text-gray-900 mb-1">Printer Setup Request</h4>
+                                <p class="text-gray-700 text-sm">
+                                    Provide your details below and our expert technician will contact you within 24
+                                    hours to schedule your printer setup.
+                                </p>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <form id="setupFormData" class="space-y-3 sm:space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+                            <div class="form-group">
+                                <label for="setupName"
+                                    class="block text-xs sm:text-sm font-semibold text-gray-800 mb-1 sm:mb-2">
+                                    <i class="fas fa-user mr-1 sm:mr-2 text-xs sm:text-sm"
+                                        style="color: #007dbd;"></i>Full Name
+                                </label>
+                                <input type="text" id="setupName" name="name" required
+                                    placeholder="Enter your full name"
+                                    class="w-full px-2 sm:px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:border-[#007dbd] transition-all duration-300 bg-white text-sm sm:text-base"
+                                    style="--tw-ring-color: rgba(0, 125, 189, 0.2);"
+                                    onfocus="this.style.borderColor='#007dbd'; this.style.boxShadow='0 0 0 2px rgba(0, 125, 189, 0.2)'"
+                                    onblur="this.style.borderColor='#d1d5db'; this.style.boxShadow='none'">
+                            </div>
+                            <div class="form-group">
+                                <label for="setupEmail"
+                                    class="block text-xs sm:text-sm font-semibold text-gray-800 mb-1 sm:mb-2">
+                                    <i class="fas fa-envelope mr-1 sm:mr-2 text-xs sm:text-sm"
+                                        style="color: #007dbd;"></i>Email Address
+                                </label>
+                                <input type="email" id="setupEmail" name="email" required
+                                    placeholder="your.email@example.com"
+                                    class="w-full px-2 sm:px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:border-[#007dbd] transition-all duration-300 bg-white text-sm sm:text-base"
+                                    style="--tw-ring-color: rgba(0, 125, 189, 0.2);"
+                                    onfocus="this.style.borderColor='#007dbd'; this.style.boxShadow='0 0 0 2px rgba(0, 125, 189, 0.2)'"
+                                    onblur="this.style.borderColor='#d1d5db'; this.style.boxShadow='none'">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+                            <div class="form-group">
+                                <label for="setupPhone"
+                                    class="block text-xs sm:text-sm font-semibold text-gray-800 mb-1 sm:mb-2">
+                                    <i class="fas fa-phone mr-1 sm:mr-2 text-xs sm:text-sm"
+                                        style="color: #007dbd;"></i>Phone Number
+                                </label>
+                                <input type="tel" id="setupPhone" name="phone" required placeholder="+1 (555) 123-4567"
+                                    class="w-full px-2 sm:px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:border-[#007dbd] transition-all duration-300 bg-white text-sm sm:text-base"
+                                    style="--tw-ring-color: rgba(0, 125, 189, 0.2);"
+                                    onfocus="this.style.borderColor='#007dbd'; this.style.boxShadow='0 0 0 2px rgba(0, 125, 189, 0.2)'"
+                                    onblur="this.style.borderColor='#d1d5db'; this.style.boxShadow='none'">
+                            </div>
+                            <div class="form-group">
+                                <label for="setupModel"
+                                    class="block text-xs sm:text-sm font-semibold text-gray-800 mb-1 sm:mb-2">
+                                    <i class="fas fa-print mr-1 sm:mr-2 text-xs sm:text-sm"
+                                        style="color: #007dbd;"></i>Printer Model
+                                </label>
+                                <input type="text" id="setupModel" name="model" required
+                                    placeholder="e.g., LaserJet Pro M404n, PIXMA TR4520"
+                                    class="w-full px-2 sm:px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:border-[#007dbd] transition-all duration-300 bg-white text-sm sm:text-base"
+                                    style="--tw-ring-color: rgba(0, 125, 189, 0.2);"
+                                    onfocus="this.style.borderColor='#007dbd'; this.style.boxShadow='0 0 0 2px rgba(0, 125, 189, 0.2)'"
+                                    onblur="this.style.borderColor='#d1d5db'; this.style.boxShadow='none'">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="setupBrand"
+                                class="block text-xs sm:text-sm font-semibold text-gray-800 mb-1 sm:mb-2">
+                                <i class="fas fa-tag mr-1 sm:mr-2 text-xs sm:text-sm"
+                                    style="color: #007dbd;"></i>Printer Brand
+                            </label>
+                            <select id="setupBrand" name="brand"
+                                class="w-full px-2 sm:px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:border-[#007dbd] transition-all duration-300 bg-white text-sm sm:text-base"
+                                style="--tw-ring-color: rgba(0, 125, 189, 0.2);"
+                                onfocus="this.style.borderColor='#007dbd'; this.style.boxShadow='0 0 0 2px rgba(0, 125, 189, 0.2)'"
+                                onblur="this.style.borderColor='#d1d5db'; this.style.boxShadow='none'">
+                                <option value="">Select your printer brand</option>
+                                <option value="HP">HP (Hewlett-Packard)</option>
+                                <option value="Canon">Canon</option>
+                                <option value="Epson">Epson</option>
+                                <option value="Brother">Brother</option>
+                                <option value="Other">Other Brand</option>
+                            </select>
+                        </div>
+
+
+                        <div class="flex items-start space-x-2 sm:space-x-3 p-2 sm:p-3 rounded-lg border"
+                            style="background-color: rgba(0, 125, 189, 0.05); border-color: rgba(0, 125, 189, 0.2);">
+                            <input type="checkbox" id="setupAgreement" name="agreement" required
+                                class="w-3 h-3 sm:w-4 sm:h-4 border-gray-300 rounded focus:ring-2 mt-0.5 flex-shrink-0"
+                                style="accent-color: #007dbd;"
+                                onfocus="this.style.outline='2px solid rgba(0, 125, 189, 0.5)'">
+                            <label for="setupAgreement" class="text-xs text-gray-700 leading-relaxed">
+                                I agree to be contacted by our support team for printer setup assistance and
+                                understand that my information will be used to provide technical support services.
+                            </label>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 pt-2">
+                            <button type="button" id="cancelSetup"
+                                class="bg-gray-100 text-gray-700 py-2 px-3 sm:px-4 rounded-lg font-semibold hover:bg-gray-200 transition-all duration-300 border border-gray-200 hover:border-gray-300 text-sm sm:text-base">
+                                <i class="fas fa-times mr-1 sm:mr-2 text-xs sm:text-sm"></i>Cancel
+                            </button>
+                            <button type="submit" id="submitSetup"
+                                class="text-white py-2 px-3 sm:px-4 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl text-sm sm:text-base"
+                                style="background-color: #007dbd;" onmouseover="this.style.backgroundColor='#005a8b'"
+                                onmouseout="this.style.backgroundColor='#007dbd'">
+                                <i class="fas fa-rocket mr-1 sm:mr-2 text-xs sm:text-sm"></i>Start Setup Process
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Installation Progress -->
+                <div id="installationProgress" class="py-4 sm:py-6 lg:py-8 px-4 sm:px-6 lg:px-10 hidden">
+                    <div class="flex justify-between items-center mb-3 sm:mb-4">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <i class="fas fa-download mr-1 sm:mr-2 text-sm sm:text-base"
+                                style="color: #007dbd;"></i>Installing Printer
+                            Setup
+                        </h3>
+                        <div class="text-xs sm:text-sm text-gray-500">
+                            <span id="progressPercentage">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4 sm:mb-6">
+                        <div class="bg-gray-200 rounded-full h-2 sm:h-3 overflow-hidden">
+                            <div id="progressBar" class="h-full rounded-full transition-all duration-500 ease-out"
+                                style="width: 0%; background: linear-gradient(90deg, #007dbd 0%, #005a8b 100%);"></div>
+                        </div>
+                    </div>
+
+                    <div id="installationSteps" class="space-y-2 sm:space-y-3">
+                        <div class="installation-step flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded border"
+                            style="border-color: rgba(0, 125, 189, 0.2);">
+                            <div class="step-icon w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-clock text-xs" style="color: #007dbd;"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-xs sm:text-sm font-medium text-gray-900">Initializing Setup</h4>
+                                <p class="text-xs text-gray-600">Preparing printer installation environment...</p>
+                            </div>
+                        </div>
+
+                        <div class="installation-step flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded border"
+                            style="border-color: rgba(0, 125, 189, 0.2);">
+                            <div class="step-icon w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-download text-xs" style="color: #007dbd;"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-xs sm:text-sm font-medium text-gray-900">Downloading Drivers</h4>
+                                <p class="text-xs text-gray-600">Fetching latest printer drivers...</p>
+                            </div>
+                        </div>
+
+                        <div class="installation-step flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded border"
+                            style="border-color: rgba(0, 125, 189, 0.2);">
+                            <div class="step-icon w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-cog text-xs" style="color: #007dbd;"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-xs sm:text-sm font-medium text-gray-900">Configuring Settings</h4>
+                                <p class="text-xs text-gray-600">Setting up printer preferences...</p>
+                            </div>
+                        </div>
+
+                        <div class="installation-step flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded border"
+                            style="border-color: rgba(0, 125, 189, 0.2);">
+                            <div class="step-icon w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-wifi text-xs" style="color: #007dbd;"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-xs sm:text-sm font-medium text-gray-900">Network Configuration</h4>
+                                <p class="text-xs text-gray-600">Setting up wireless connection...</p>
+                            </div>
+                        </div>
+
+                        <div class="installation-step flex items-center space-x-2 sm:space-x-3 p-2 sm:p-3 rounded border"
+                            style="border-color: rgba(0, 125, 189, 0.2);">
+                            <div class="step-icon w-5 h-5 sm:w-6 sm:h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                                style="background-color: rgba(0, 125, 189, 0.1);">
+                                <i class="fas fa-check text-xs" style="color: #007dbd;"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-xs sm:text-sm font-medium text-gray-900">Finalizing Setup</h4>
+                                <p class="text-xs text-gray-600">Completing printer installation...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="installationLog" class="mt-3 sm:mt-4 p-2 sm:p-3 rounded border"
+                        style="background-color: rgba(0, 125, 189, 0.05); border-color: rgba(0, 125, 189, 0.2);">
+                        <h4 class="text-xs sm:text-sm font-medium text-gray-900 mb-1 sm:mb-2">
+                            <i class="fas fa-terminal mr-1 sm:mr-2 text-xs sm:text-sm"
+                                style="color: #007dbd;"></i>Installation Log
+                        </h4>
+                        <div id="logContent"
+                            class="text-xs text-gray-600 font-mono space-y-1 max-h-20 sm:max-h-24 overflow-y-auto">
+                            <!-- Log entries will be added here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Modal -->
+                <div id="installationError" class="py-4 sm:py-6 lg:py-8 px-4 sm:px-6 lg:px-10 hidden">
+                    <div class="text-center">
+                        <div
+                            class="w-12 h-12 sm:w-16 sm:h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+                            <i class="fas fa-exclamation-triangle text-red-600 text-lg sm:text-2xl"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl lg:text-2xl font-semibold text-gray-900 mb-2">Installation Failed
+                        </h3>
+                        <p class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6 px-2">
+                            We encountered an issue during the installation process. Our technical team has been
+                            notified and will contact you shortly to resolve this issue.
+                        </p>
+
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-3 sm:p-4 mb-4 sm:mb-6">
+                            <h4 class="font-medium text-red-800 mb-2 text-sm sm:text-base">Error Details:</h4>
+                            <p class="text-red-700 text-xs sm:text-sm">
+                                <strong>Error Code:</strong> INST_ERR_001<br>
+                                <strong>Description:</strong> Driver compatibility issue detected<br>
+                                <strong>Time:</strong> <span id="errorTime"></span>
+                            </p>
+                        </div>
+
+                        <div class="space-y-2 sm:space-y-3">
+                            <button id="retryInstallation"
+                                class="w-full bg-primary text-white py-2 sm:py-3 rounded-lg font-semibold hover:bg-secondary transition-colors text-sm sm:text-base">
+                                <i class="fas fa-redo mr-1 sm:mr-2 text-xs sm:text-sm"></i>Retry Installation
+                            </button>
+                            <button id="contactSupport"
+                                class="w-full bg-green-600 text-white py-2 sm:py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-sm sm:text-base">
+                                <i class="fas fa-phone mr-1 sm:mr-2 text-xs sm:text-sm"></i>Contact Support
+                            </button>
+                            <button id="closeErrorModal"
+                                class="w-full bg-gray-500 text-white py-2 sm:py-3 rounded-lg font-semibold hover:bg-gray-600 transition-colors text-sm sm:text-base">
+                                <i class="fas fa-times mr-1 sm:mr-2 text-xs sm:text-sm"></i>Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
